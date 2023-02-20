@@ -1,5 +1,11 @@
 In the following examples you can replace `eng?` with your native language of choice.
 
+According to the [mpv manual](https://mpv.io/manual/master/#options-alang):
+
+> Different container formats employ different language codes. DVDs use ISO 639-1 two-letter language codes, Matroska, MPEG-TS and NUT use ISO 639-2 three-letter language codes, while OGM uses a free-form identifier.
+
+Wikipedia has a [decent list](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) of language codes.
+
 ### Use native subtitles with foreign language audio.
 
 ```json
